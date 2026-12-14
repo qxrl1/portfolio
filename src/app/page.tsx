@@ -13,7 +13,7 @@ export default function Home() {
   return (
     <>
 
-      <div className="absolute top-0 right-0 w-[70vw] h-screen z-0 overflow-hidden">
+      <div className="absolute top-0 right-0 w-full sm:w-[70vw] h-screen z-0 overflow-hidden">
         <DitherVeil
           revealRadius={140}
           src={"/image.jpg"}
@@ -25,7 +25,7 @@ export default function Home() {
         />
       </div>
 
-      <main className="relative px-50 py-14 z-10 pointer-events-none">
+      <main className="relative mx-auto w-full max-w-[1600px] px-4 py-8 sm:px-8 sm:py-14 lg:px-16 xl:px-24 2xl:px-32 z-10 pointer-events-none">
         <Nav />
 
         <motion.div className="flex flex-col text-white"
@@ -37,9 +37,11 @@ export default function Home() {
             <p className="text-text-3 text-md tracking-wide">Software Engineer - São Paulo</p>
           </div>
 
-          <div className="flex flex-col justify-center items-start mt-10 break-after-auto w-[50%]">
-            <p className="text-text-3 text-lg tracking-wider font-medium">I design and build for the web — interfaces, design systems, and full-stack
-              products that ship.</p>
+          <div className="flex flex-col justify-center items-start mt-10 break-after-auto w-full sm:w-3/4 lg:w-1/2">
+            <p className="text-text-3 text-lg tracking-wider font-medium">
+              I{"'"}m a Software Engineer and Reverse Engineer —
+              I like to build things and web development.
+            </p>
           </div>
         </motion.div>
 
@@ -73,7 +75,7 @@ export default function Home() {
         >
           <h2 className="text-2xl font-poppin text-text-2 tracking-wide">Projects</h2>
 
-          <motion.ul className="grid-cols-2 gap-8 inline-grid mt-3 pointer-events-auto"
+          <motion.ul className="inline-grid grid-cols-1 gap-5 mt-3 pointer-events-auto sm:grid-cols-2 sm:gap-8"
           >
             {projects.map((v: IProject, k) => (
               <motion.li
