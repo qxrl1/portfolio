@@ -51,7 +51,7 @@ export default function Project(props: ProjectProps) {
           <p className='text-inter font-light text-text-2/50 text-sm '>{props.description}</p>
         </div>
 
-        <div className='flex mt-2 mb-1 gap-1.5 items-center'>
+        <div className='flex mt-2 mb-1 gap-1.5 items-center flex-wrap'>
 
           {props.techs.map((v: TECH, i) => (
             <div key={i} className='outline rounded outline-[#303030] shadow-sm shadow-foreground'>

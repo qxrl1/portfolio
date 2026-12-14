@@ -7,7 +7,7 @@ import * as motion from "motion/react-client"
 
 export default function Projects() {
   return (
-    <main className="relative px-50 py-14 z-10">
+    <main className="relative mx-auto w-full max-w-[1600px] px-4 py-8 sm:px-8 sm:py-14 lg:px-16 xl:px-24 2xl:px-32 z-10">
       <Nav />
 
       <motion.section className="mt-12 pt-10"
@@ -16,7 +16,7 @@ export default function Projects() {
       >
         <h2 className="text-2xl font-poppin text-text-2 tracking-wide">Projects</h2>
 
-        <motion.ul className="grid-cols-3 gap-5 inline-grid mt-3"
+        <motion.ul className="grid w-full grid-cols-1 gap-4 mt-3 sm:grid-cols-2 sm:gap-5 xl:grid-cols-3"
         >
           {projects.map((v: IProject, k) => (
             <motion.li
