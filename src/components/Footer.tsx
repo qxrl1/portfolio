@@ -1,3 +1,4 @@
+import { Icon } from '@iconify/react'
 import Link from 'next/link'
 
 export default function Footer() {
@@ -12,7 +13,10 @@ export default function Footer() {
         </ul>
       </div>
 
-      <p className="text-xs">@qxrl1</p>
+      <div className='flex flex-row items-center gap-2'>
+        <Link target="blank" rel="noopener noreferrer" href={"https://www.github.com/qxrl1"}><Icon icon={"akar-icons:github-fill"} /></Link>
+        <p className="text-xs">@qxrl1</p>
+      </div>
     </footer>
   )
 }
